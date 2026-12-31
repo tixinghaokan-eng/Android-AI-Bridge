@@ -1,0 +1,179 @@
+{
+  "globalVariables": [],
+  "macroExportVersion": 1,
+  "macro": {
+    "aiGenerated": 1,
+    "breakpoints": [],
+    "disabledTimestamp": 0,
+    "exportedActionBlocks": [],
+    "forceEvenIfNotEnabledTimestamp": 0,
+    "isActionBlock": false,
+    "isExtra": false,
+    "isFavourite": false,
+    "localVariables": [],
+    "localVarsAlphabetical": true,
+    "m_GUID": -100000,
+    "m_name": "Android AI Bridge · B站动态",
+    "m_description": "在亮屏时启动 哔哩哔哩，等待 5 秒，按文字点击「动态」，再向上滑动一次。两个手势都要求应用在前台。请解锁后在首页测试。",
+    "m_descriptionOpen": true,
+    "m_category": "Android AI Bridge",
+    "m_enabled": true,
+    "m_excludeLog": false,
+    "m_headingColor": 0,
+    "m_isOrCondition": false,
+    "m_triggerList": [
+      {
+        "m_classType": "WebHookTrigger",
+        "m_SIGUID": -100001,
+        "disableLogging": false,
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "m_constraintList": [],
+        "identifier": "BiliLOCALONLY"
+      }
+    ],
+    "m_actionList": [
+      {
+        "m_classType": "LaunchActivityAction",
+        "m_SIGUID": -100002,
+        "disableLogging": false,
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "m_constraintList": [],
+        "m_applicationName": "哔哩哔哩",
+        "m_packageToLaunch": "tv.danmaku.bili",
+        "m_startNew": false,
+        "m_excludeFromRecents": false,
+        "option": 0
+      },
+      {
+        "m_classType": "PauseAction",
+        "m_SIGUID": -100003,
+        "disableLogging": false,
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "m_constraintList": [],
+        "m_delayInSeconds": 5,
+        "m_delayInMilliSeconds": 0,
+        "m_useAlarm": false,
+        "unitForVariables": 0
+      },
+      {
+        "m_classType": "UIInteractionAction",
+        "m_SIGUID": -100004,
+        "disableLogging": false,
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "m_constraintList": [
+          {
+            "m_classType": "ActiveApplicationConstraint",
+            "m_SIGUID": -100005,
+            "disableLogging": false,
+            "m_isDisabled": false,
+            "m_isOrCondition": false,
+            "m_constraintList": [],
+            "m_active": true,
+            "m_foreground": true,
+            "m_applicationNameList": [
+              "哔哩哔哩"
+            ],
+            "m_packageNameList": [
+              "tv.danmaku.bili"
+            ],
+            "usePackageNameOption": 0
+          },
+          {
+            "m_classType": "ScreenOnOffConstraint",
+            "m_SIGUID": -100006,
+            "disableLogging": false,
+            "m_isDisabled": false,
+            "m_isOrCondition": false,
+            "m_constraintList": [],
+            "m_screenOn": true
+          }
+        ],
+        "action": 0,
+        "uiInteractionConfiguration": {
+          "type": "Click",
+          "blocking": true,
+          "checkOverlays": false,
+          "clickOption": 1,
+          "contentDescription": "",
+          "textContent": "动态",
+          "textMatchOption": 0,
+          "longClick": false,
+          "xyPercentages": false
+        }
+      },
+      {
+        "m_classType": "PauseAction",
+        "m_SIGUID": -100007,
+        "disableLogging": false,
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "m_constraintList": [],
+        "m_delayInSeconds": 1,
+        "m_delayInMilliSeconds": 800,
+        "m_useAlarm": false,
+        "unitForVariables": 0
+      },
+      {
+        "m_classType": "UIInteractionAction",
+        "m_SIGUID": -100008,
+        "disableLogging": false,
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "m_constraintList": [
+          {
+            "m_classType": "ActiveApplicationConstraint",
+            "m_SIGUID": -100009,
+            "disableLogging": false,
+            "m_isDisabled": false,
+            "m_isOrCondition": false,
+            "m_constraintList": [],
+            "m_active": true,
+            "m_foreground": true,
+            "m_applicationNameList": [
+              "哔哩哔哩"
+            ],
+            "m_packageNameList": [
+              "tv.danmaku.bili"
+            ],
+            "usePackageNameOption": 0
+          },
+          {
+            "m_classType": "ScreenOnOffConstraint",
+            "m_SIGUID": -100010,
+            "disableLogging": false,
+            "m_isDisabled": false,
+            "m_isOrCondition": false,
+            "m_constraintList": [],
+            "m_screenOn": true
+          }
+        ],
+        "action": 6,
+        "uiInteractionConfiguration": {
+          "type": "Gesture",
+          "startX": 50,
+          "startY": 74,
+          "endX": 50,
+          "endY": 26,
+          "durationMs": 430,
+          "xyPercentages": true,
+          "waitBeforeNext": true
+        }
+      }
+    ],
+    "m_constraintList": [
+      {
+        "m_classType": "ScreenOnOffConstraint",
+        "m_SIGUID": -100011,
+        "disableLogging": false,
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "m_constraintList": [],
+        "m_screenOn": true
+      }
+    ]
+  }
+}
